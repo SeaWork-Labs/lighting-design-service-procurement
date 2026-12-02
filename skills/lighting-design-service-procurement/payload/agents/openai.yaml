@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "照明工程设计服务采购商机"
+display_name_en: "Lighting Design Service Procurement Assistant"
+short_description: "查询照明设计服务采购线索并依据公告原文整理商机"
+description: "查询照明、景观照明及夜景亮化设计服务采购意向和招标公告，区分独立设计采购与工程包内服务，并保留原文依据。"
+default_prompt: "使用 $lighting-design-service-procurement 查询照明工程设计服务采购商机，默认近30天第1页，区分独立设计采购与工程包内服务并附原文链接。"
+examples_zh:
+  - "查询近30天全国照明工程设计服务采购意向和招标公告，先展示第1页并附匹配依据与原文链接。"
+  - "核验这份景观照明设计采购公告，整理服务范围、成果、节点、费用口径和资格；未披露项按原文标注。"
+  - "分析某地区近6个月夜景亮化设计服务采购样本，区分独立设计采购和工程包内服务，并说明样本限制。"
+examples_en:
+  - "Find nationwide procurement intentions and tender notices for lighting design services from the past 30 days, starting with page one and citing source links."
+  - "Review this landscape-lighting design procurement notice and summarize its disclosed scope, deliverables, milestones, fee basis, and qualifications."
+  - "Analyze a regional six-month sample of nightscape lighting design procurement, distinguishing standalone services from bundled work and stating limits."
+interface:
+  display_name: "照明工程设计服务采购商机"
+  short_description: "查询照明设计服务采购线索并依据公告原文整理商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $lighting-design-service-procurement 查询照明工程设计服务采购商机，默认近30天第1页，区分独立设计采购与工程包内服务并附原文链接。"
